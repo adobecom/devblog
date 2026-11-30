@@ -43,7 +43,9 @@ async function loadData() {
 }
 
 /**
- * Clean, normalize, and polish article description for LLM readability
+ * Clean, normalize, and polish article description for LLM readability purely algorithmically.
+ * Automatically resolves cut-off sentences, strips editorial meta prefixes,
+ * and falls back cleanly if no summary text was authored.
  */
 function cleanDescription(desc, title) {
   let cleaned = (desc || '')
@@ -52,9 +54,17 @@ function cleanDescription(desc, title) {
     .replace(/\r?\n/g, ' ')
     .replace(/\s+/g, ' ');
 
-  // Replace copy-pasted banner updates from 2018 with real semantic descriptions
+  // Strip generic editorial intro prefixes (e.g. Editor's notes, author bios)
+  cleaned = cleaned
+    .replace(/^Editor['’]s\s+Note:.*?[!.](?:\s+|$)/i, '')
+    .replace(/^(Hello,\s+everyone!\s+)?I\s+am\s+[^.!?]+[.!?]\s*/i, '')
+    .replace(/^[A-Z][a-zA-Z\s]+is\s+(Group\s+Product\s+Manager|a\s+recent\s+graduate|founder)[^.!?]+[.!?]\s*/i, '')
+    .replace(/^[,;:\-\s]+/, '')
+    .trim();
+
+  // Replace copy-pasted CEP banner updates from legacy 2018 posts
   if (/^Update\s+\d+\/\d+\/\d+:\s*Our CEP Getting Started/i.test(cleaned)) {
-    const t = title.toLowerCase();
+    const t = (title || '').toLowerCase();
     if (t.includes('json')) {
       return 'How to handle JSON objects and data serialization between CEP panel JavaScript and ExtendScript.';
     }
@@ -69,40 +79,30 @@ function cleanDescription(desc, title) {
     }
   }
 
-  // Strip editorial prefixes that don't add semantic value for LLMs
-  cleaned = cleaned
-    .replace(/^Editor['’]s\s+Note:.*?[!.](?:\s+|$)/i, '')
-    .replace(/^(Hello,\s+everyone!\s+)?I\s+am\s+[^.!?]+[.!?]\s*/i, '')
-    .replace(/^[A-Z][a-zA-Z\s]+is\s+(Group\s+Product\s+Manager|a\s+recent\s+graduate|founder)[^.!?]+[.!?]\s*/i, '')
-    .replace(/^[,;:\-\s]+/, '') // Strip any leading punctuation left over
-    .trim();
+  // Check if description ends with ellipsis or trailing dangling preposition/conjunction
+  const hadEllipsis = /(?:\.{2,}|\u2026)\s*$/.test(cleaned);
+  cleaned = cleaned.replace(/(?:\.{2,}|\u2026)\s*$/, '').trim();
 
-  // If description was truncated with ellipsis, trim it cleanly
-  cleaned = cleaned.replace(/[.…]+\s*$/, '').trim();
+  const hasDanglingWord = /[,;:\-\s]+(?:and|the|a|an|of|in|to|with|for|or|on|from|that|by|as|is|are|was|were|their|our|your)\s*$/i.test(cleaned);
 
-  // Ensure trailing punctuation without double periods
+  if (hadEllipsis || hasDanglingWord) {
+    // If there is an earlier complete sentence boundary, trim back to the complete sentence
+    const lastPunct = Math.max(cleaned.lastIndexOf('. '), cleaned.lastIndexOf('! '), cleaned.lastIndexOf('? '));
+    if (lastPunct > 30) {
+      cleaned = cleaned.substring(0, lastPunct + 1).trim();
+    } else {
+      // Otherwise cleanly strip the trailing dangling word/clause
+      cleaned = cleaned.replace(/[,;:\-\s]+(?:and|the|a|an|of|in|to|with|for|or|on|from|that|by|as|is|are|was|were|their|our|your)\s*$/i, '').trim();
+    }
+  }
+
+  // Ensure trailing punctuation
   if (cleaned.length > 0 && !/[.!?]$/.test(cleaned)) {
     cleaned += '.';
   }
 
-  // Fallback if cleaned description is empty, incomplete or too short
-  if (!cleaned || cleaned.length < 30 || /^(Over|Davide is)\s*\.?$/i.test(cleaned)) {
-    const t = title.toLowerCase();
-    if (t.includes('approved') && t.includes('rejections')) {
-      return 'Best practices and review checklist to pass Adobe Express add-on marketplace submission and avoid common rejections.';
-    }
-    if (t.includes('oauth')) {
-      return 'Implementation sample and guide for OAuth authentication in Adobe Photoshop.';
-    }
-    if (t.includes('8 steps')) {
-      return 'Step-by-step guide to building and testing your first Photoshop UXP plugin.';
-    }
-    if (t.includes('image search')) {
-      return 'Tutorial on building an image search plugin for Adobe Photoshop.';
-    }
-    if (t.includes('summer iso c++')) {
-      return 'Highlights and standards updates from the Summer ISO C++ Standards Meeting.';
-    }
+  // If description is empty, too short, or lacks semantic substance, generate clean dynamic summary from title
+  if (!cleaned || cleaned.length < 35 || /^(over|davide is|this week|in addition)\b/i.test(cleaned)) {
     return `Technical guide and developer reference for ${title}.`;
   }
 
@@ -110,29 +110,295 @@ function cleanDescription(desc, title) {
 }
 
 /**
- * Build standard-compliant llms.txt content following llmstxt.org format:
- * - [Title](URL): Description
+ * Extract clean, human-readable topics for an article
+ */
+/**
+ * Extract topic labels dynamically from the fetched article metadata
+ * (adobeApp, tags, and adobeCloud), matching the site's live buildTagItems logic
+ * without any hardcoded tag lists or static ternary ladders.
+ */
+function extractTopics(a) {
+  const seen = new Set();
+  const topics = [];
+
+  const addTopic = (val) => {
+    if (!val || typeof val !== 'string') return;
+    const clean = val.trim();
+    if (!clean) return;
+    const key = clean.toLowerCase();
+    if (seen.has(key)) return;
+    seen.add(key);
+
+    // Dynamic formatting: if short acronym (<=4 letters, e.g. UXP, CEP, AEM, PDF, AI), uppercase it,
+    // otherwise capitalize first letter.
+    const formatted = clean.length <= 4 && !/[^a-zA-Z]/.test(clean)
+      ? clean.toUpperCase()
+      : clean.charAt(0).toUpperCase() + clean.slice(1);
+
+    topics.push(formatted);
+  };
+
+  // 1. Primary: Products from adobeApp (e.g. Photoshop, Adobe Express, InDesign)
+  if (a.adobeApp) {
+    a.adobeApp.split(',').forEach(addTopic);
+  }
+
+  // 2. Secondary: Article tags from article:tag metadata
+  const tags = parseTags(a.tags);
+  tags.forEach(addTopic);
+
+  // 3. Fallback: Adobe Cloud (e.g. Creative Cloud, Experience Cloud, Document Cloud)
+  if (topics.length < 3 && a.adobeCloud) {
+    a.adobeCloud.split(',').forEach(addTopic);
+  }
+
+  return topics.slice(0, 4).join(', ') || 'Developer Tools';
+}
+
+/**
+ * Normalize any raw date string or timestamp into ISO format (YYYY-MM-DD).
+ * Handles MM-DD-YYYY (from meta[name="publication-date"]), YYYY-MM-DD,
+ * MM/DD/YYYY, and numeric timestamps.
+ */
+function normalizeToIsoDate(raw) {
+  if (!raw) return null;
+  const str = String(raw).trim();
+
+  // YYYY-MM-DD
+  if (/^\d{4}-\d{2}-\d{2}$/.test(str)) {
+    return str;
+  }
+
+  // MM-DD-YYYY or MM/DD/YYYY (e.g. from meta[name="publication-date"] "11-25-2026")
+  const mdy = str.match(/^(\d{1,2})[-/](\d{1,2})[-/](\d{4})$/);
+  if (mdy) {
+    return `${mdy[3]}-${mdy[1].padStart(2, '0')}-${mdy[2].padStart(2, '0')}`;
+  }
+
+  // YYYY/MM/DD
+  const ymd = str.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})$/);
+  if (ymd) {
+    return `${ymd[1]}-${ymd[2].padStart(2, '0')}-${ymd[3].padStart(2, '0')}`;
+  }
+
+  // Timestamp in seconds or milliseconds
+  if (/^\d{10,13}$/.test(str)) {
+    const ts = parseInt(str, 10);
+    const ms = str.length === 10 ? ts * 1000 : ts;
+    const d = new Date(ms);
+    if (!Number.isNaN(d.getTime())) {
+      return d.toISOString().split('T')[0];
+    }
+  }
+
+  return null;
+}
+
+/**
+ * Determine the canonical publication date (YYYY-MM-DD)
+ * Prioritizes meta[name="publication-date"], sortDate, date, and sortDateTimestamp
+ */
+function getPublicationDate(a) {
+  const candidates = [
+    a['publication-date'],
+    a.publicationDate,
+    a['publication_date'],
+    a.sortDate,
+    a.date,
+    a.sortDateTimestamp,
+  ];
+
+  for (const candidate of candidates) {
+    const normalized = normalizeToIsoDate(candidate);
+    if (normalized) return normalized;
+  }
+
+  // Fallback to year/month extracted from article path (/en/publish/YYYY/MM/...)
+  const match = (a.path || '').match(/\/(\d{4})\/(\d{2})\//);
+  if (match && match[2] !== '00') {
+    return `${match[1]}-${match[2]}-01`;
+  }
+
+  return '2026-01-01';
+}
+
+/**
+ * Extract values from comma-separated metadata fields.
+ * Matches splitProductValues in web-components/search/blog-search.js.
+ */
+function splitProductValues(...fields) {
+  return fields
+    .filter(Boolean)
+    .flatMap((field) => field.split(','))
+    .map((v) => v.trim())
+    .filter(Boolean);
+}
+
+/**
+ * Safely parse JSON tags into an array of lowercase strings
+ */
+function parseTags(tagField) {
+  if (!tagField) return [];
+  if (Array.isArray(tagField)) return tagField.map((t) => String(t).toLowerCase());
+  try {
+    const parsed = JSON.parse(tagField);
+    return Array.isArray(parsed) ? parsed.map((t) => String(t).toLowerCase()) : [];
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Categorize an article dynamically into its core platform without repeating child products.
+ * Uses official adobeCloud metadata, grouping multi-cloud or unassigned into Developer Tools.
+ */
+function categorizeArticle(a) {
+  const clouds = splitProductValues(a.adobeCloud);
+  if (clouds.length === 1) {
+    return clouds[0];
+  }
+  return 'Developer Tools';
+}
+
+/**
+ * Format a single article entry for markdown output
+ */
+function formatArticleEntry(a, { includeTopics = false } = {}) {
+  const url = `${BASE_URL}${a.path}`;
+  const pubDate = getPublicationDate(a);
+  const summary = cleanDescription(a.description, a.title);
+
+  const lines = [`- [${a.title}](${url})`];
+  lines.push(`  - Published: ${pubDate}`);
+
+  if (a.updatedDate && /^\d{4}-\d{2}-\d{2}$/.test(a.updatedDate) && a.updatedDate !== pubDate) {
+    lines.push(`  - Last updated: ${a.updatedDate}`);
+  }
+
+  if (includeTopics) {
+    lines.push(`  - Topics: ${extractTopics(a)}`);
+  }
+
+  lines.push(`  - Summary: ${summary}`);
+  return lines.join('\n');
+}
+
+/**
+ * Build standard-compliant llms.txt content following the user's recommended structure:
+ * - Header & About
+ * - Main Topics
+ * - Latest Articles (chronological, with Published, Topics, Summary)
+ * - Topic Sections (Adobe Express, Creative Cloud, Experience Cloud, Document Cloud, Tools & AI)
+ * - Important Resources
  */
 function buildLlmsTxt(articles) {
+  // Deduplicate articles by title (keeping the first / newest one)
+  const seen = new Set();
+  const deduped = [];
+  articles.forEach((a) => {
+    const key = (a.title || '').trim().toLowerCase();
+    if (!seen.has(key)) {
+      seen.add(key);
+      deduped.push(a);
+    }
+  });
+
+  // Sort chronological: newest to oldest
+  deduped.sort((a, b) => {
+    const dateA = getPublicationDate(a);
+    const dateB = getPublicationDate(b);
+    return dateB.localeCompare(dateA);
+  });
+
+  // Group by non-overlapping cloud platform dynamically from metadata
+  const categories = ['Creative Cloud', 'Experience Cloud', 'Document Cloud', 'Developer Tools'];
+  const groups = new Map();
+  categories.forEach((cat) => groups.set(cat, []));
+
+  deduped.forEach((a) => {
+    const cat = categorizeArticle(a);
+    if (!groups.has(cat)) groups.set(cat, []);
+    groups.get(cat).push(a);
+  });
+
   const lines = [
     '# Adobe Developer Blog',
     '',
-    '> The latest developer news, tutorials, and resources from Adobe.',
+    '> The latest developer news, tutorials, technical guides,',
+    '> product updates, and resources from Adobe.',
     '',
-    `The Adobe Developer Blog (${BASE_URL}/) delivers technical articles, guides, tutorials, and roadmap updates for developers building across Adobe Express, Creative Cloud, Experience Cloud, and Document Cloud.`,
+    '## About',
     '',
-    '## Articles',
-    'A complete, chronological directory of technical tutorials, architectural deep-dives, migration guides, and release notes from the Adobe Developer Blog. Key topic areas covered across these articles include:',
-    '- **Adobe Express & Add-ons**: Building add-ons with the Add-on SDK, Developer MCP Server, Translation Connectors, theme APIs, and enterprise distribution.',
-    '- **Creative Cloud Desktop Extensibility (UXP & CEP)**: UXP plugin APIs, Bolt UXP, Webview UI, native C++ hybrid plugins, and CEP-to-UXP migration roadmaps for Photoshop, Premiere Pro, InDesign, and Illustrator.',
-    '- **Adobe Experience Cloud & Edge Delivery Services**: High-performance web publishing, Edge Delivery Services (EDS), Adobe Developer App Builder (I/O Runtime, serverless architecture), and Adobe Commerce storefront blocks.',
-    '- **Adobe Document Cloud & Acrobat Services**: Acrobat APIs, PDF Services, WebAssembly module splitting, document generation, and automated PDF accessibility tagging.',
+    'The Adobe Developer Blog provides technical resources for',
+    'developers building across Adobe Express, Creative Cloud,',
+    'Experience Cloud, and Document Cloud.',
+    '',
+    '## Main Topics',
     '',
   ];
 
-  articles.forEach((p) => {
-    lines.push(`- [${p.title}](${BASE_URL}${p.path}): ${cleanDescription(p.description, p.title)}`);
+  categories.forEach((cat) => {
+    lines.push(`- ${cat}`);
   });
+
+  lines.push('', '## Latest Articles', '');
+
+  // Track rendered article paths so NO article is EVER repeated anywhere in llms.txt
+  const renderedPaths = new Set();
+
+  // Latest 10 articles with Published, Topics, and Summary
+  const latestArticles = deduped.slice(0, 10);
+  latestArticles.forEach((a) => {
+    renderedPaths.add(a.path);
+    lines.push(formatArticleEntry(a, { includeTopics: true }));
+  });
+
+  // Non-overlapping platform sections containing the remaining articles without any repetition
+  categories.forEach((cat) => {
+    const remaining = (groups.get(cat) || []).filter((a) => !renderedPaths.has(a.path));
+    if (remaining.length === 0) return;
+    lines.push('', `## ${cat}`, '');
+    remaining.forEach((a) => {
+      renderedPaths.add(a.path);
+      lines.push(formatArticleEntry(a));
+    });
+  });
+
+  // Dynamic Important Resources: link to live site filters for Clouds & Products
+  const cloudSet = new Set();
+  const prodMap = new Map();
+
+  articles.forEach((a) => {
+    splitProductValues(a.adobeCloud).forEach((c) => cloudSet.add(c));
+    splitProductValues(a.adobeApp).forEach((p) => {
+      prodMap.set(p, (prodMap.get(p) || 0) + 1);
+    });
+  });
+
+  const topProducts = [...prodMap.entries()]
+    .filter(([_, count]) => count >= 5)
+    .sort((a, b) => b[1] - a[1])
+    .map(([prod]) => prod);
+
+  lines.push(
+    '',
+    '## Important Resources',
+    '',
+    `- [Adobe Developer Blog](${BASE_URL}/)`,
+    '',
+    '### Browse by Adobe Cloud',
+  );
+
+  cloudSet.forEach((c) => {
+    lines.push(`- [${c} Articles](${BASE_URL}/?cloud=${encodeURIComponent(c)})`);
+  });
+
+  if (topProducts.length > 0) {
+    lines.push('', '### Browse by Product');
+    topProducts.forEach((p) => {
+      lines.push(`- [${p} Articles](${BASE_URL}/?prod=${encodeURIComponent(p)})`);
+    });
+  }
 
   return `${lines.join('\n').trim()}\n`;
 }
@@ -191,5 +457,8 @@ module.exports = {
   generateLlmsFiles,
   buildLlmsTxt,
   cleanDescription,
+  extractTopics,
+  getPublicationDate,
+  categorizeArticle,
   loadData,
 };
