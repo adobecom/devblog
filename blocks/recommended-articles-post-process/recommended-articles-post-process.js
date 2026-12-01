@@ -39,16 +39,15 @@ async function loadCSS(href) {
   });
 }
 
-async function fetchOGImage(articlePath) {
+async function fetchArticleDoc(articlePath) {
   try {
     const pathname = articlePath.startsWith('http') ? new URL(articlePath).pathname : articlePath;
     const res = await fetch(pathname);
     if (!res.ok) return null;
     const html = await res.text();
-    const doc = new DOMParser().parseFromString(html, 'text/html');
-    return doc.querySelector('meta[property="og:image"]')?.getAttribute('content') || null;
+    return new DOMParser().parseFromString(html, 'text/html');
   } catch (e) {
-    console.warn('fetchOGImage failed:', e);
+    console.warn('fetchArticleDoc failed:', e);
     return null;
   }
 }
@@ -84,10 +83,15 @@ export default async function init(blockEl) {
     const alt = article.querySelector('h3')?.textContent || '';
     const articlePath = new URL(article.href).pathname.split('.')[0];
     const hasHeroVideo = videoIndex[articlePath] === true;
-    const ogImage = await fetchOGImage(article.href);
+    const doc = await fetchArticleDoc(article.href);
+    const ogImage = doc?.querySelector('meta[property="og:image"]')?.getAttribute('content') || null;
+    const mDate = doc?.querySelector('meta[name="m_date"]')?.getAttribute('content')?.trim() || '';
     const mediaEl = buildMediaElement(ogImage, alt, false, hasHeroVideo);
 
     imageContainer.replaceChildren(...(mediaEl ? [mediaEl] : []));
+
+    const dateEl = article.querySelector('.article-card-date');
+    if (dateEl) dateEl.textContent = mDate;
 
     if (imageContainer.childElementCount === 0) {
       const n = getDefaultImageNumber(article.href);

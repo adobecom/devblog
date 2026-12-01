@@ -568,3 +568,38 @@ a.article-card:hover .media-play-overlay svg,
 a.article-card:focus-visible .media-play-overlay svg {
   transform: scale(1.06);
 }
+
+.recommended-articles-content-wrapper>h3::first-letter {
+  text-transform: uppercase;
+}
+
+/* Heading anchor links */
+main h3[id] {
+  scroll-margin-top: 90px;
+}
+
+main h3 .anchor-link {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 8px;
+  color: var(--color-gray-500, #909090);
+  opacity: 0.6;
+  text-decoration: none;
+  vertical-align: middle;
+  transition: opacity 0.15s ease, color 0.15s ease;
+}
+
+main h3:hover .anchor-link,
+main h3 .anchor-link:hover,
+main h3 .anchor-link:focus-visible {
+  opacity: 1;
+  color: var(--link-color, #274dea);
+}
+
+main h3 .anchor-link svg {
+  fill: currentColor;
+}
+
+main .quote {
+  max-width: var(--grid-container-width);
+}
