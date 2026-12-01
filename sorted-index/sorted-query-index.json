@@ -1,8 +1,35 @@
 {
-  "total": 124,
+  "total": 125,
   "offset": 0,
-  "limit": 124,
+  "limit": 125,
   "data": [
+    {
+      "path": "/en/publish/2026/11/six-community-tools-for-faster-uxp-plugin-and-express-add-on-development",
+      "image": "/en/publish/2026/11/media_142bb5701335abce857be627482e95e4c7711f509.jpg?width=1200&format=pjpg&optimize=medium",
+      "date": "",
+      "title": "Six Community Tools for Faster UXP Plugin and Express Add-on Development",
+      "author": "Ingo Eichel",
+      "description": "Catch InDesign bugs before they ship, let an AI agent debug your UXP plugin, and see if your add-on idea already exists. Six developer tools to try.",
+      "tags": "[\"developer tools\",\"community\",\"uxp\",\"plugins\",\"add-ons\",\"ai\",\"cep\",\"typescript\",\"developers\"]",
+      "imageAlt": "",
+      "robots": "",
+      "lastModified": "1796090172",
+      "Removed from Medium?": "",
+      "sortDateTimestamp": "1795996800",
+      "sortDate": "2026-11-30",
+      "sortDateTimestampLegacy": "",
+      "updatedDate": "",
+      "adobeCloud": "Creative Cloud",
+      "adobeApp": "InDesign, Adobe Express",
+      "mediaUrl": "",
+      "metaTitle": "",
+      "shortDescription": "",
+      "newsletterPlanned": "December 2026",
+      "newsletterPublished": "",
+      "importer": "",
+      "updateNote": "",
+      "isHeroVideo": false
+    },
     {
       "path": "/en/publish/2026/11/adobe-max-in-miami-what-developers-told-us-about-their-migration-to-uxp",
       "image": "/en/publish/2026/11/media_1001d92ecf664b5d689bb61a8425f7b747ab54cc8.jpg?width=1200&format=pjpg&optimize=medium",
@@ -2088,7 +2115,7 @@
       "date": "",
       "title": "MAX 2023 Recap: Everything You Need to Know About Adobe Express Add-Ons",
       "author": "Colene Chow",
-      "description": "��The Express ecosystem is growing really fast, helping you work seamlessly across the many tools and clouds that you use every day.” — Scott Belsky, ...",
+      "description": "“The Express ecosystem is growing really fast, helping you work seamlessly across the many tools and clouds that you use every day.” — Scott Belsky, ...",
       "tags": "[\"adobe max\",\"adobe-cloud-platform\",\"generative ai tools\",\"add-ons\"]",
       "imageAlt": "︎",
       "robots": "",
@@ -3379,5 +3406,5 @@
     "updateNote"
   ],
   ":type": "sheet",
-  "generatedAt": "2026-11-30T21:06:21.557Z"
+  "generatedAt": "2026-12-01T10:34:50.210Z"
 }
