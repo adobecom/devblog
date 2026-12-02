@@ -8,7 +8,7 @@
     <link>https://blog.developer.adobe.com</link>
     <description>The latest developer news, tutorials, and resources from Adobe.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:56:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:43:47 GMT</lastBuildDate>
     <atom:link href="https://blog.developer.adobe.com/rss.xml" rel="self" type="application/rss+xml"/>
     
     <item>
@@ -18,8 +18,8 @@
       <description><![CDATA[Catch InDesign bugs before they ship, let an AI agent debug your UXP plugin, and see if your add-on idea already exists. Six developer tools to try.]]></description>
       <dc:creator><![CDATA[Ingo Eichel]]></dc:creator>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://blog.developer.adobe.com/en/publish/2026/11/media_142bb5701335abce857be627482e95e4c7711f509.jpg?width=1200&amp;format=pjpg&amp;optimize=medium" type="image/jpeg" length="0"/>
-      <media:content url="https://blog.developer.adobe.com/en/publish/2026/11/media_142bb5701335abce857be627482e95e4c7711f509.jpg?width=1200&amp;format=pjpg&amp;optimize=medium" medium="image"/>
+      <enclosure url="https://blog.developer.adobe.com/en/publish/2026/11/media_1aaf74a3dbe7044c52fa78f606362acdc19115dd9.png?width=1200&amp;format=pjpg&amp;optimize=medium" type="image/png" length="0"/>
+      <media:content url="https://blog.developer.adobe.com/en/publish/2026/11/media_1aaf74a3dbe7044c52fa78f606362acdc19115dd9.png?width=1200&amp;format=pjpg&amp;optimize=medium" medium="image"/>
     </item>
     <item>
       <title><![CDATA[Adobe MAX in Miami: What Developers Told Us About Their Migration to UXP]]></title>
