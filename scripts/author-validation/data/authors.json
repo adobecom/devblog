@@ -579,8 +579,8 @@
     "image": "/images/authors/ingo-eichel.png",
     "fallbackImage": "/images/default-images/default-image-1.png",
     "latestArticle": {
-      "title": "Adobe Developers Live 2026 Recap: CEP to UXP Migration, Express Connectors, and Our Next Steps",
-      "date": "2026-10-14"
+      "title": "Six Community Tools for Faster UXP Plugin and Express Add-on Development",
+      "date": "2026-11-30"
     },
     "isComplete": true
   },

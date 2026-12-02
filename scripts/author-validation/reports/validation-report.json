@@ -51,31 +51,14 @@
     ]
   },
   {
-    "name": "Sharayoo Jog",
-    "slug": "sharayoo-jog",
+    "name": "Abhishek Jain",
+    "slug": "abhishek-jain",
     "latestArticle": {
-      "title": "Check Out Our New Developer Resources, Plus a New Plugin Showcase Page on Behance",
-      "date": "2021-11-30",
-      "url": "https://blog.developer.adobe.com/en/publish/2022/09/check-out-our-new-developer-resources-plus-a-new-plugin-showcase-page-on-behance"
+      "title": "Troubleshoot Issues Installing Extensions and Add-ons for Creative Cloud apps",
+      "date": "2019-11-29",
+      "url": "https://blog.developer.adobe.com/en/publish/2023/01/troubleshoot-issues-installing-extensions-and-add-ons-for-creative-cloud-apps"
     },
-    "docUrl": "/en/authors/sharayoo-jog",
-    "hasDoc": false,
-    "issues": [
-      "No author landing page (Google Doc)",
-      "Missing headline/title",
-      "Missing LinkedIn URL",
-      "Missing image in author document"
-    ]
-  },
-  {
-    "name": "Ashikka Gupta",
-    "slug": "ashikka-gupta",
-    "latestArticle": {
-      "title": "Building an Image Search Plugin for Photoshop",
-      "date": "2021-12-31",
-      "url": "https://blog.developer.adobe.com/en/publish/2022/03/building-an-image-search-plugin-for-photoshop"
-    },
-    "docUrl": "/en/authors/ashikka-gupta",
+    "docUrl": "/en/authors/abhishek-jain",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
@@ -102,14 +85,31 @@
     ]
   },
   {
-    "name": "Abhishek Jain",
-    "slug": "abhishek-jain",
+    "name": "Sharayoo Jog",
+    "slug": "sharayoo-jog",
     "latestArticle": {
-      "title": "Troubleshoot Issues Installing Extensions and Add-ons for Creative Cloud apps",
-      "date": "2019-11-29",
-      "url": "https://blog.developer.adobe.com/en/publish/2023/01/troubleshoot-issues-installing-extensions-and-add-ons-for-creative-cloud-apps"
+      "title": "Check Out Our New Developer Resources, Plus a New Plugin Showcase Page on Behance",
+      "date": "2021-11-30",
+      "url": "https://blog.developer.adobe.com/en/publish/2022/09/check-out-our-new-developer-resources-plus-a-new-plugin-showcase-page-on-behance"
     },
-    "docUrl": "/en/authors/abhishek-jain",
+    "docUrl": "/en/authors/sharayoo-jog",
+    "hasDoc": false,
+    "issues": [
+      "No author landing page (Google Doc)",
+      "Missing headline/title",
+      "Missing LinkedIn URL",
+      "Missing image in author document"
+    ]
+  },
+  {
+    "name": "Ashikka Gupta",
+    "slug": "ashikka-gupta",
+    "latestArticle": {
+      "title": "Building an Image Search Plugin for Photoshop",
+      "date": "2021-12-31",
+      "url": "https://blog.developer.adobe.com/en/publish/2022/03/building-an-image-search-plugin-for-photoshop"
+    },
+    "docUrl": "/en/authors/ashikka-gupta",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
@@ -323,23 +323,6 @@
     ]
   },
   {
-    "name": "Walter Kimaro",
-    "slug": "walter-kimaro",
-    "latestArticle": {
-      "title": "My Experience Building an Adobe Express Add-on",
-      "date": "2023-08-04",
-      "url": "https://blog.developer.adobe.com/en/publish/2023/08/my-experience-building-an-adobe-express-add-on"
-    },
-    "docUrl": "/en/authors/walter-kimaro",
-    "hasDoc": false,
-    "issues": [
-      "No author landing page (Google Doc)",
-      "Missing headline/title",
-      "Missing LinkedIn URL",
-      "Missing image in author document"
-    ]
-  },
-  {
     "name": "Arun Nagpal",
     "slug": "arun-nagpal",
     "latestArticle": {
@@ -374,14 +357,14 @@
     ]
   },
   {
-    "name": "Sandeep Paliwal",
-    "slug": "sandeep-paliwal",
+    "name": "Walter Kimaro",
+    "slug": "walter-kimaro",
     "latestArticle": {
-      "title": "Adobe Developer App Builder — Support for Setting Response Headers",
-      "date": "2023-07-21",
-      "url": "https://blog.developer.adobe.com/en/publish/2023/07/adobe-developer-app-builder-support-for-setting-response-headers"
+      "title": "My Experience Building an Adobe Express Add-on",
+      "date": "2023-08-04",
+      "url": "https://blog.developer.adobe.com/en/publish/2023/08/my-experience-building-an-adobe-express-add-on"
     },
-    "docUrl": "/en/authors/sandeep-paliwal",
+    "docUrl": "/en/authors/walter-kimaro",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
@@ -408,14 +391,14 @@
     ]
   },
   {
-    "name": "Avanish Gandhi",
-    "slug": "avanish-gandhi",
+    "name": "Tony Evers",
+    "slug": "tony-evers",
     "latestArticle": {
-      "title": "Introducing a New Developer Distribution Portal for Listing UXP Plugins in the Creative Cloud Marketplace",
-      "date": "2023-02-23",
-      "url": "https://blog.developer.adobe.com/en/publish/2023/03/introducing-a-new-developer-distribution-portal-for-listing-uxp-plugins-in-the-creative-cloud-marketplace"
+      "title": "Distributing Adobe Commerce Patches at Scale",
+      "date": "2023-05-08",
+      "url": "https://blog.developer.adobe.com/en/publish/2023/05/distributing-adobe-commerce-patches-at-scale"
     },
-    "docUrl": "/en/authors/avanish-gandhi",
+    "docUrl": "/en/authors/tony-evers",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
@@ -425,14 +408,14 @@
     ]
   },
   {
-    "name": "Tony Evers",
-    "slug": "tony-evers",
+    "name": "Avanish Gandhi",
+    "slug": "avanish-gandhi",
     "latestArticle": {
-      "title": "Distributing Adobe Commerce Patches at Scale",
-      "date": "2023-05-08",
-      "url": "https://blog.developer.adobe.com/en/publish/2023/05/distributing-adobe-commerce-patches-at-scale"
+      "title": "Introducing a New Developer Distribution Portal for Listing UXP Plugins in the Creative Cloud Marketplace",
+      "date": "2023-02-23",
+      "url": "https://blog.developer.adobe.com/en/publish/2023/03/introducing-a-new-developer-distribution-portal-for-listing-uxp-plugins-in-the-creative-cloud-marketplace"
     },
-    "docUrl": "/en/authors/tony-evers",
+    "docUrl": "/en/authors/avanish-gandhi",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
@@ -484,6 +467,23 @@
       "url": "https://blog.developer.adobe.com/en/publish/2021/08/finding-your-feet-with-adobe-developer-app-builder"
     },
     "docUrl": "/en/authors/john-hill",
+    "hasDoc": false,
+    "issues": [
+      "No author landing page (Google Doc)",
+      "Missing headline/title",
+      "Missing LinkedIn URL",
+      "Missing image in author document"
+    ]
+  },
+  {
+    "name": "Sandeep Paliwal",
+    "slug": "sandeep-paliwal",
+    "latestArticle": {
+      "title": "Adobe Developer App Builder — Support for Setting Response Headers",
+      "date": "2023-07-21",
+      "url": "https://blog.developer.adobe.com/en/publish/2023/07/adobe-developer-app-builder-support-for-setting-response-headers"
+    },
+    "docUrl": "/en/authors/sandeep-paliwal",
     "hasDoc": false,
     "issues": [
       "No author landing page (Google Doc)",
