@@ -1,35 +1,8 @@
 {
-  "total": 128,
+  "total": 127,
   "offset": 0,
-  "limit": 128,
+  "limit": 127,
   "data": [
-    {
-      "path": "/en/publish/2026/09/copy-of-introducing-the-uxp-hub",
-      "image": "/en/publish/2026/09/media_109c8394ac951a6922d0dcebec269a2d69df64e84.png?width=1200&format=pjpg&optimize=medium",
-      "date": "",
-      "title": "Test",
-      "author": "Karan Singh Chandel",
-      "description": "Find UXP guides, API docs, and migration guidance for CEP extensions in one place, from your first plugin to publishing on Marketplace.",
-      "tags": "[\"uxp\",\"cep\",\"plugin development\",\"extensibility\",\"developers\"]",
-      "imageAlt": "UXP HUB Banner Image",
-      "robots": "",
-      "lastModified": "1796313402",
-      "Removed from Medium?": "",
-      "sortDateTimestamp": "1789516800",
-      "sortDate": "2026-09-16",
-      "sortDateTimestampLegacy": "",
-      "updatedDate": "2026-12-12",
-      "adobeCloud": "Creative Cloud",
-      "adobeApp": "Photoshop, Premiere Pro, InDesign, Adobe Media Encoder",
-      "mediaUrl": "",
-      "metaTitle": "",
-      "shortDescription": "",
-      "newsletterPlanned": "September 2026",
-      "newsletterPublished": "",
-      "importer": "",
-      "updateNote": "We have improved the UXP Hub across the board since we launched it in September. After Effects has joined the supported host applications, the changelog now covers UXP 9.5.0 and offers an RSS feed, and the compatibility matrix and API reference are up to date. The Migration Center now has expanded migration guides and a roadmap with the key CEP to UXP milestones across Adobe applications. Bookmark the UXP Hub as your starting point for everything around UXP migration and building new plugins.",
-      "isHeroVideo": false
-    },
     {
       "path": "/en/publish/2026/11/six-community-tools-for-faster-uxp-plugin-and-express-add-on-development",
       "image": "/en/publish/2026/11/media_1aaf74a3dbe7044c52fa78f606362acdc19115dd9.png?width=1200&format=pjpg&optimize=medium",
@@ -3487,5 +3460,5 @@
     "updateNote"
   ],
   ":type": "sheet",
-  "generatedAt": "2026-12-04T12:25:28.825Z"
+  "generatedAt": "2026-12-04T12:33:17.576Z"
 }
