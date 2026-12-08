@@ -8,7 +8,7 @@
     <link>https://blog.developer.adobe.com</link>
     <description>The latest developer news, tutorials, and resources from Adobe.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:02:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:03:37 GMT</lastBuildDate>
     <atom:link href="https://blog.developer.adobe.com/rss.xml" rel="self" type="application/rss+xml"/>
     
     <item>
@@ -17,9 +17,19 @@
       <guid isPermaLink="true">https://blog.developer.adobe.com/en/publish/2026/11/six-community-tools-for-faster-uxp-plugin-and-express-add-on-development</guid>
       <description><![CDATA[Catch InDesign bugs before they ship, let an AI agent debug your UXP plugin, and see if your add-on idea already exists. Six developer tools to try.]]></description>
       <dc:creator><![CDATA[Ingo Eichel]]></dc:creator>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <enclosure url="https://blog.developer.adobe.com/en/publish/2026/11/media_1aaf74a3dbe7044c52fa78f606362acdc19115dd9.png?width=1200&amp;format=pjpg&amp;optimize=medium" type="image/png" length="0"/>
       <media:content url="https://blog.developer.adobe.com/en/publish/2026/11/media_1aaf74a3dbe7044c52fa78f606362acdc19115dd9.png?width=1200&amp;format=pjpg&amp;optimize=medium" medium="image"/>
+    </item>
+    <item>
+      <title><![CDATA[Code with Confidence: TypeScript Definitions for Adobe InDesign UXP Scripting]]></title>
+      <link>https://blog.developer.adobe.com/en/publish/2026/12/code-with-confidence-typescript-definitions-for-adobe-indesign-uxp-scripting</link>
+      <guid isPermaLink="true">https://blog.developer.adobe.com/en/publish/2026/12/code-with-confidence-typescript-definitions-for-adobe-indesign-uxp-scripting</guid>
+      <description><![CDATA[Catch typos, null errors, and wrong event names while you write, not after users hit them. Add indesign-uxp-types to any InDesign UXP script.]]></description>
+      <dc:creator><![CDATA[Vlad Vladila]]></dc:creator>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://blog.developer.adobe.com/en/publish/2026/12/media_13076356dba5d09ba57e59fbcdbf11dce74358215.png?width=1200&amp;format=pjpg&amp;optimize=medium" type="image/png" length="0"/>
+      <media:content url="https://blog.developer.adobe.com/en/publish/2026/12/media_13076356dba5d09ba57e59fbcdbf11dce74358215.png?width=1200&amp;format=pjpg&amp;optimize=medium" medium="image"/>
     </item>
     <item>
       <title><![CDATA[Adobe MAX in Miami: What Developers Told Us About Their Migration to UXP]]></title>
