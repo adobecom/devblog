@@ -40,7 +40,7 @@
       "tags": "[\"uxp\",\"typescript\",\"javascript\",\"scripting\",\"type definitions\",\"plugins\",\"developer tools\"]",
       "imageAlt": "VS Code flags paragraph.geometricBounds with the error: Property 'geometricBounds' does not exist on type 'Paragraph'.",
       "robots": "",
-      "lastModified": "1796689932",
+      "lastModified": "1796709817",
       "Removed from Medium?": "",
       "sortDateTimestamp": "1796601600",
       "sortDate": "2026-12-07",
@@ -3487,5 +3487,5 @@
     "updateNote"
   ],
   ":type": "sheet",
-  "generatedAt": "2026-12-08T05:51:40.461Z"
+  "generatedAt": "2026-12-08T06:08:31.721Z"
 }
