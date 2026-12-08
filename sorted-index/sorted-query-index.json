@@ -1,7 +1,7 @@
 {
-  "total": 127,
+  "total": 128,
   "offset": 0,
-  "limit": 127,
+  "limit": 128,
   "data": [
     {
       "path": "/en/publish/2026/11/six-community-tools-for-faster-uxp-plugin-and-express-add-on-development",
@@ -13,12 +13,12 @@
       "tags": "[\"developer tools\",\"community\",\"uxp\",\"plugins\",\"add-ons\",\"ai\",\"cep\",\"typescript\",\"developers\"]",
       "imageAlt": "",
       "robots": "",
-      "lastModified": "1796280265",
+      "lastModified": "1796690247",
       "Removed from Medium?": "",
       "sortDateTimestamp": "1795996800",
       "sortDate": "2026-11-30",
       "sortDateTimestampLegacy": "",
-      "updatedDate": "",
+      "updatedDate": "2026-12-07",
       "adobeCloud": "Creative Cloud",
       "adobeApp": "InDesign, Adobe Express",
       "mediaUrl": "",
@@ -27,8 +27,35 @@
       "newsletterPlanned": "December 2026",
       "newsletterPublished": "",
       "importer": "",
-      "updateNote": "",
+      "updateNote": "Now that we are adding separate blog posts for each solution, we are also adding those links here. We just published a blog post about TypeScript for InDesign.",
       "isHeroVideo": false
+    },
+    {
+      "path": "/en/publish/2026/12/code-with-confidence-typescript-definitions-for-adobe-indesign-uxp-scripting",
+      "image": "/en/publish/2026/12/media_13076356dba5d09ba57e59fbcdbf11dce74358215.png?width=1200&format=pjpg&optimize=medium",
+      "date": "",
+      "title": "Code with Confidence: TypeScript Definitions for Adobe InDesign UXP Scripting",
+      "author": "Vlad Vladila",
+      "description": "Catch typos, null errors, and wrong event names while you write, not after users hit them. Add indesign-uxp-types to any InDesign UXP script.",
+      "tags": "[\"uxp\",\"typescript\",\"javascript\",\"scripting\",\"type definitions\",\"plugins\",\"developer tools\"]",
+      "imageAlt": "VS Code flags paragraph.geometricBounds with the error: Property 'geometricBounds' does not exist on type 'Paragraph'.",
+      "robots": "",
+      "lastModified": "1796689932",
+      "Removed from Medium?": "",
+      "sortDateTimestamp": "1796601600",
+      "sortDate": "2026-12-07",
+      "sortDateTimestampLegacy": "",
+      "updatedDate": "",
+      "adobeCloud": "Creative Cloud",
+      "adobeApp": "InDesign",
+      "mediaUrl": "",
+      "metaTitle": "",
+      "shortDescription": "",
+      "newsletterPlanned": "December",
+      "newsletterPublished": "",
+      "importer": "",
+      "updateNote": "",
+      "isHeroVideo": true
     },
     {
       "path": "/en/publish/2026/11/adobe-max-in-miami-what-developers-told-us-about-their-migration-to-uxp",
@@ -3460,5 +3487,5 @@
     "updateNote"
   ],
   ":type": "sheet",
-  "generatedAt": "2026-12-06T13:08:22.947Z"
+  "generatedAt": "2026-12-08T04:10:16.385Z"
 }
