@@ -1,8 +1,35 @@
 {
-  "total": 128,
+  "total": 129,
   "offset": 0,
-  "limit": 128,
+  "limit": 129,
   "data": [
+    {
+      "path": "/en/publish/2026/12/uxp-debugger-for-vs-code-debug-plugins-and-scripts-in-your-favorite-editor",
+      "image": "/en/publish/2026/12/media_181c55369ad44f5b971a6c4edb3c17e6e990dd9e4.png?width=1200&format=pjpg&optimize=medium",
+      "date": "",
+      "title": "UXP Debugger for VS Code: Debug Plugins and Scripts Without Leaving Your Favorite Editor",
+      "author": "Jaroslav Bereza",
+      "description": "Set breakpoints in your original source, inspect runtime values and CSS, and let AI agents diagnose real errors in your UXP plugins.",
+      "tags": "[\"developer tools\",\"uxp\",\"plugins\",\"debugging\",\"vs code\",\"typescript\",\"ai\"]",
+      "imageAlt": "",
+      "robots": "",
+      "lastModified": "1797283314",
+      "Removed from Medium?": "",
+      "sortDateTimestamp": "1797206400",
+      "sortDate": "2026-12-14",
+      "sortDateTimestampLegacy": "",
+      "updatedDate": "",
+      "adobeCloud": "Creative Cloud",
+      "adobeApp": "Photoshop, InDesign, Premiere, After Effects, Media Encoder",
+      "mediaUrl": "",
+      "metaTitle": "",
+      "shortDescription": "",
+      "newsletterPlanned": "December 2026",
+      "newsletterPublished": "",
+      "importer": "",
+      "updateNote": "",
+      "isHeroVideo": true
+    },
     {
       "path": "/en/publish/2026/11/six-community-tools-for-faster-uxp-plugin-and-express-add-on-development",
       "image": "/en/publish/2026/11/media_1aaf74a3dbe7044c52fa78f606362acdc19115dd9.png?width=1200&format=pjpg&optimize=medium",
@@ -3487,5 +3514,5 @@
     "updateNote"
   ],
   ":type": "sheet",
-  "generatedAt": "2026-12-09T16:17:29.845Z"
+  "generatedAt": "2026-12-14T22:12:44.859Z"
 }
