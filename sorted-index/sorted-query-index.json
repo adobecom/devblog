@@ -5,7 +5,7 @@
   "data": [
     {
       "path": "/en/publish/2026/12/uxp-debugger-for-vs-code-debug-plugins-and-scripts-in-your-favorite-editor",
-      "image": "/en/publish/2026/12/media_181c55369ad44f5b971a6c4edb3c17e6e990dd9e4.png?width=1200&format=pjpg&optimize=medium",
+      "image": "/en/publish/2026/12/media_12b8a831e769c218929fc897f871393e8a7e8579e.png?width=1200&format=pjpg&optimize=medium",
       "date": "",
       "title": "UXP Debugger for VS Code: Debug Plugins and Scripts Without Leaving Your Favorite Editor",
       "author": "Jaroslav Bereza",
@@ -13,7 +13,7 @@
       "tags": "[\"developer tools\",\"uxp\",\"plugins\",\"debugging\",\"vs code\",\"typescript\",\"ai\"]",
       "imageAlt": "",
       "robots": "",
-      "lastModified": "1797283314",
+      "lastModified": "1797287853",
       "Removed from Medium?": "",
       "sortDateTimestamp": "1797206400",
       "sortDate": "2026-12-14",
@@ -3514,5 +3514,5 @@
     "updateNote"
   ],
   ":type": "sheet",
-  "generatedAt": "2026-12-14T22:12:44.859Z"
+  "generatedAt": "2026-12-15T07:17:10.494Z"
 }
