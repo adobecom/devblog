@@ -8,7 +8,7 @@
     <link>https://blog.developer.adobe.com</link>
     <description>The latest developer news, tutorials, and resources from Adobe.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:21:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:37:33 GMT</lastBuildDate>
     <atom:link href="https://blog.developer.adobe.com/rss.xml" rel="self" type="application/rss+xml"/>
     
     <item>
@@ -18,8 +18,8 @@
       <description><![CDATA[Set breakpoints in your original source, inspect runtime values and CSS, and let AI agents diagnose real errors in your UXP plugins.]]></description>
       <dc:creator><![CDATA[Jaroslav Bereza]]></dc:creator>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://blog.developer.adobe.com/en/publish/2026/12/media_181c55369ad44f5b971a6c4edb3c17e6e990dd9e4.png?width=1200&amp;format=pjpg&amp;optimize=medium" type="image/png" length="0"/>
-      <media:content url="https://blog.developer.adobe.com/en/publish/2026/12/media_181c55369ad44f5b971a6c4edb3c17e6e990dd9e4.png?width=1200&amp;format=pjpg&amp;optimize=medium" medium="image"/>
+      <enclosure url="https://blog.developer.adobe.com/en/publish/2026/12/media_12b8a831e769c218929fc897f871393e8a7e8579e.png?width=1200&amp;format=pjpg&amp;optimize=medium" type="image/png" length="0"/>
+      <media:content url="https://blog.developer.adobe.com/en/publish/2026/12/media_12b8a831e769c218929fc897f871393e8a7e8579e.png?width=1200&amp;format=pjpg&amp;optimize=medium" medium="image"/>
     </item>
     <item>
       <title><![CDATA[Six Community Tools for Faster UXP Plugin and Express Add-on Development]]></title>
