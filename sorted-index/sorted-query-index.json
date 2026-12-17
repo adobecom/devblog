@@ -7,13 +7,13 @@
       "path": "/en/publish/2026/12/celebrating-the-2026-developer-champions",
       "image": "/en/publish/2026/12/media_156d366f45cb70de5138f4a7f18ad7e63c1caff24.png?width=1200&format=pjpg&optimize=medium",
       "date": "",
-      "title": "Celebrating the 2026 Adobe Developer Champions",
+      "title": "Celebrating the 2026 Adobe Developer Champions: Tools to Build With Today",
       "author": "Erin Finnegan",
       "description": "Meet the 12 Champions behind Bolt, MATE, and tools that help you build, migrate, and ship Creative Cloud plugins and Express add-ons.",
       "tags": "[\"developer champions\",\"developers\",\"add-ons\",\"plugins\",\"uxp\",\"cep\",\"ai\",\"mcp server\",\"developer tools\"]",
       "imageAlt": "",
       "robots": "",
-      "lastModified": "1797515859",
+      "lastModified": "1797534376",
       "Removed from Medium?": "",
       "sortDateTimestamp": "1797465600",
       "sortDate": "2026-12-17",
@@ -40,7 +40,7 @@
       "tags": "[\"add-ons\",\"plugins\",\"add-on development\",\"uxp\",\"developers\",\"developer champion\",\"community\"]",
       "imageAlt": "",
       "robots": "",
-      "lastModified": "1797510993",
+      "lastModified": "1797528881",
       "Removed from Medium?": "",
       "sortDateTimestamp": "1797379200",
       "sortDate": "2026-12-16",
@@ -3568,5 +3568,5 @@
     "updateNote"
   ],
   ":type": "sheet",
-  "generatedAt": "2026-12-17T14:09:46.394Z"
+  "generatedAt": "2026-12-17T19:37:58.136Z"
 }
