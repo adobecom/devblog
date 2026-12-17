@@ -1,8 +1,35 @@
 {
-  "total": 130,
+  "total": 131,
   "offset": 0,
-  "limit": 130,
+  "limit": 131,
   "data": [
+    {
+      "path": "/en/publish/2026/12/celebrating-the-2026-developer-champions",
+      "image": "/en/publish/2026/12/media_156d366f45cb70de5138f4a7f18ad7e63c1caff24.png?width=1200&format=pjpg&optimize=medium",
+      "date": "",
+      "title": "Celebrating the 2026 Adobe Developer Champions",
+      "author": "Erin Finnegan",
+      "description": "Meet the 12 Champions behind Bolt, MATE, and tools that help you build, migrate, and ship Creative Cloud plugins and Express add-ons.",
+      "tags": "[\"developer champions\",\"developers\",\"add-ons\",\"plugins\",\"uxp\",\"cep\",\"ai\",\"mcp server\",\"developer tools\"]",
+      "imageAlt": "",
+      "robots": "",
+      "lastModified": "1797515859",
+      "Removed from Medium?": "",
+      "sortDateTimestamp": "1797465600",
+      "sortDate": "2026-12-17",
+      "sortDateTimestampLegacy": "",
+      "updatedDate": "",
+      "adobeCloud": "Creative Cloud",
+      "adobeApp": "Adobe Express, InDesign, Photoshop",
+      "mediaUrl": "",
+      "metaTitle": "",
+      "shortDescription": "",
+      "newsletterPlanned": "December 2026",
+      "newsletterPublished": "",
+      "importer": "",
+      "updateNote": "",
+      "isHeroVideo": false
+    },
     {
       "path": "/en/publish/2026/12/get-unstuck-on-your-first-addobe-express-add-on-how-a-developer-champion-helped-me-succeed",
       "image": "/en/publish/2026/12/media_13b432871286f6de52ce63714c516c4a76b662676.jpg?width=1200&format=pjpg&optimize=medium",
@@ -3541,5 +3568,5 @@
     "updateNote"
   ],
   ":type": "sheet",
-  "generatedAt": "2026-12-17T12:39:20.512Z"
+  "generatedAt": "2026-12-17T14:09:46.394Z"
 }
