@@ -1,8 +1,35 @@
 {
-  "total": 129,
+  "total": 130,
   "offset": 0,
-  "limit": 129,
+  "limit": 130,
   "data": [
+    {
+      "path": "/en/publish/2026/12/get-unstuck-on-your-first-addobe-express-add-on-how-a-developer-champion-helped-me-succeed",
+      "image": "/JQmoiv8eBm8",
+      "date": "",
+      "title": "Get Unstuck on Your First Adobe Express Add-On: How a Developer Champion Helped Me Succeed",
+      "author": "Amybeth Menendez",
+      "description": "Hitting a wall on your first add-on? Post in the community, ask for a call, and learn how the code works. See what one Developer Champion's help changed.",
+      "tags": "[\"add-ons\",\"plugins\",\"add-on development\",\"uxp\",\"developers\",\"developer champion\",\"community\"]",
+      "imageAlt": "",
+      "robots": "",
+      "lastModified": "1797468246",
+      "Removed from Medium?": "",
+      "sortDateTimestamp": "1797379200",
+      "sortDate": "2026-12-16",
+      "sortDateTimestampLegacy": "",
+      "updatedDate": "",
+      "adobeCloud": "Creative Cloud",
+      "adobeApp": "Adobe Express, Photoshop",
+      "mediaUrl": "",
+      "metaTitle": "",
+      "shortDescription": "",
+      "newsletterPlanned": "December 2026",
+      "newsletterPublished": "",
+      "importer": "",
+      "updateNote": "",
+      "isHeroVideo": true
+    },
     {
       "path": "/en/publish/2026/12/uxp-debugger-for-vs-code-debug-plugins-and-scripts-in-your-favorite-editor",
       "image": "/en/publish/2026/12/media_12b8a831e769c218929fc897f871393e8a7e8579e.png?width=1200&format=pjpg&optimize=medium",
@@ -3514,5 +3541,5 @@
     "updateNote"
   ],
   ":type": "sheet",
-  "generatedAt": "2026-12-16T07:56:11.697Z"
+  "generatedAt": "2026-12-17T00:49:47.649Z"
 }
