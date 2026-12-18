@@ -4,6 +4,33 @@
   "limit": 131,
   "data": [
     {
+      "path": "/en/publish/2026/12/code-with-confidence-typescript-definitions-for-adobe-indesign-uxp-scripting",
+      "image": "/en/publish/2026/12/media_13076356dba5d09ba57e59fbcdbf11dce74358215.png?width=1200&format=pjpg&optimize=medium",
+      "date": "",
+      "title": "Code with Confidence: TypeScript Definitions for Adobe InDesign UXP Scripting",
+      "author": "Vlad Vladila",
+      "description": "Catch typos, null errors, and wrong event names while you write, not after users hit them. Add indesign-uxp-types to any InDesign UXP script.",
+      "tags": "[\"uxp\",\"typescript\",\"javascript\",\"scripting\",\"type definitions\",\"plugins\",\"developer tools\"]",
+      "imageAlt": "VS Code flags paragraph.geometricBounds with the error: Property 'geometricBounds' does not exist on type 'Paragraph'.",
+      "robots": "",
+      "lastModified": "1797552588",
+      "Removed from Medium?": "",
+      "sortDateTimestamp": "1796601600",
+      "sortDate": "2026-12-07",
+      "sortDateTimestampLegacy": "",
+      "updatedDate": "2026-12-17",
+      "adobeCloud": "Creative Cloud",
+      "adobeApp": "InDesign",
+      "mediaUrl": "",
+      "metaTitle": "",
+      "shortDescription": "",
+      "newsletterPlanned": "December",
+      "newsletterPublished": "",
+      "importer": "",
+      "updateNote": "We updated the last paragraph. In the earlier version the new tool Command Console III was only available as a release candidate, now it’s live on Adobe Exchange.",
+      "isHeroVideo": true
+    },
+    {
       "path": "/en/publish/2026/12/celebrating-the-2026-developer-champions",
       "image": "/en/publish/2026/12/media_156d366f45cb70de5138f4a7f18ad7e63c1caff24.png?width=1200&format=pjpg&optimize=medium",
       "date": "",
@@ -110,33 +137,6 @@
       "importer": "",
       "updateNote": "Now that we are adding separate blog posts for each solution, we are also adding those links here. We just published a blog post about TypeScript for InDesign.",
       "isHeroVideo": false
-    },
-    {
-      "path": "/en/publish/2026/12/code-with-confidence-typescript-definitions-for-adobe-indesign-uxp-scripting",
-      "image": "/en/publish/2026/12/media_13076356dba5d09ba57e59fbcdbf11dce74358215.png?width=1200&format=pjpg&optimize=medium",
-      "date": "",
-      "title": "Code with Confidence: TypeScript Definitions for Adobe InDesign UXP Scripting",
-      "author": "Vlad Vladila",
-      "description": "Catch typos, null errors, and wrong event names while you write, not after users hit them. Add indesign-uxp-types to any InDesign UXP script.",
-      "tags": "[\"uxp\",\"typescript\",\"javascript\",\"scripting\",\"type definitions\",\"plugins\",\"developer tools\"]",
-      "imageAlt": "VS Code flags paragraph.geometricBounds with the error: Property 'geometricBounds' does not exist on type 'Paragraph'.",
-      "robots": "",
-      "lastModified": "1796738281",
-      "Removed from Medium?": "",
-      "sortDateTimestamp": "1796601600",
-      "sortDate": "2026-12-07",
-      "sortDateTimestampLegacy": "",
-      "updatedDate": "",
-      "adobeCloud": "Creative Cloud",
-      "adobeApp": "InDesign",
-      "mediaUrl": "",
-      "metaTitle": "",
-      "shortDescription": "",
-      "newsletterPlanned": "December",
-      "newsletterPublished": "",
-      "importer": "",
-      "updateNote": "",
-      "isHeroVideo": true
     },
     {
       "path": "/en/publish/2026/11/adobe-max-in-miami-what-developers-told-us-about-their-migration-to-uxp",
@@ -3568,5 +3568,5 @@
     "updateNote"
   ],
   ":type": "sheet",
-  "generatedAt": "2026-12-17T23:28:47.114Z"
+  "generatedAt": "2026-12-18T04:55:22.327Z"
 }
