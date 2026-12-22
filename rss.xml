@@ -8,9 +8,29 @@
     <link>https://blog.developer.adobe.com</link>
     <description>The latest developer news, tutorials, and resources from Adobe.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:29:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:15:59 GMT</lastBuildDate>
     <atom:link href="https://blog.developer.adobe.com/rss.xml" rel="self" type="application/rss+xml"/>
     
+    <item>
+      <title><![CDATA[How Adobe Acrobat Brings Creative Tools into the PDF Workflow with the Adobe Express Embed SDK]]></title>
+      <link>https://blog.developer.adobe.com/en/publish/2026/12/how-adobe-acrobat-brings-creative-tools-into-the-pdf-workflow-with-the-adobe-express-embed-sdk</link>
+      <guid isPermaLink="true">https://blog.developer.adobe.com/en/publish/2026/12/how-adobe-acrobat-brings-creative-tools-into-the-pdf-workflow-with-the-adobe-express-embed-sdk</guid>
+      <description><![CDATA[Let users edit and generate images in your own app without building the tools. See how Acrobat hands each task to the SDK and takes the result back.]]></description>
+      <dc:creator><![CDATA[Colene Chow]]></dc:creator>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://blog.developer.adobe.com/en/publish/2026/12/media_148ac7563e009a4970524311b452435b1c56e0d1c.png?width=1200&amp;format=pjpg&amp;optimize=medium" type="image/png" length="0"/>
+      <media:content url="https://blog.developer.adobe.com/en/publish/2026/12/media_148ac7563e009a4970524311b452435b1c56e0d1c.png?width=1200&amp;format=pjpg&amp;optimize=medium" medium="image"/>
+    </item>
+    <item>
+      <title><![CDATA[How Hootsuite Connects Content Creation and Social Publishing with Adobe Express]]></title>
+      <link>https://blog.developer.adobe.com/en/publish/2026/12/how-hootsuite-connects-content-creation-and-social-publishing-with-adobe-express</link>
+      <guid isPermaLink="true">https://blog.developer.adobe.com/en/publish/2026/12/how-hootsuite-connects-content-creation-and-social-publishing-with-adobe-express</guid>
+      <description><![CDATA[Let users design and schedule social posts in one place. Hootsuite built an add-on and an embedded editor with Adobe Express in seven weeks.]]></description>
+      <dc:creator><![CDATA[Colene Chow]]></dc:creator>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://blog.developer.adobe.com/en/publish/2026/12/media_12c193c2df732edacbb6c95242d65582aaf807dd1.png?width=1200&amp;format=pjpg&amp;optimize=medium" type="image/png" length="0"/>
+      <media:content url="https://blog.developer.adobe.com/en/publish/2026/12/media_12c193c2df732edacbb6c95242d65582aaf807dd1.png?width=1200&amp;format=pjpg&amp;optimize=medium" medium="image"/>
+    </item>
     <item>
       <title><![CDATA[Code with Confidence: TypeScript Definitions for Adobe InDesign UXP Scripting]]></title>
       <link>https://blog.developer.adobe.com/en/publish/2026/12/code-with-confidence-typescript-definitions-for-adobe-indesign-uxp-scripting</link>
