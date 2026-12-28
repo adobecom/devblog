@@ -669,6 +669,38 @@ export function fixPortraitImages() {
   });
 }
 
+/**
+ * Upgrade Milo <lite-youtube> previews from hqdefault.jpg to maxresdefault.jpg (fallback: sddefault.jpg).
+ */
+export function upgradeYouTubeThumbnail(el) {
+  const id = el?.getAttribute('videoid');
+  if (!id || el.dataset.thumbUpgraded || !/^[\w-]+$/.test(id)) return;
+  el.dataset.thumbUpgraded = 'true';
+
+  const tryRes = ([res, ...rest]) => {
+    if (!res || !el.isConnected || el.classList.contains('lyt-activated')) return;
+    const url = `https://i.ytimg.com/vi/${id}/${res}.jpg`;
+    const img = new Image();
+    img.onload = () => {
+      if (!el.isConnected || el.classList.contains('lyt-activated')) return;
+      if (img.naturalWidth > 120) el.style.backgroundImage = `url("${url}")`;
+      else tryRes(rest);
+    };
+    img.onerror = () => tryRes(rest);
+    img.src = url;
+  };
+  tryRes(['maxresdefault', 'sddefault']);
+}
+
+export function initYouTubeThumbnailUpgrade(root = document.body) {
+  if (!root) return null;
+  const scan = () => root.querySelectorAll('lite-youtube[videoid]').forEach(upgradeYouTubeThumbnail);
+  scan();
+  const observer = new MutationObserver(scan);
+  observer.observe(root, { childList: true, subtree: true });
+  return observer;
+}
+
 export async function buildDevblogAutoBlocks() {
   fixImportedContent();
   addLangRoot();
