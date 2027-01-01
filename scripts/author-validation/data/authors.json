@@ -85,6 +85,26 @@
     "isComplete": true
   },
   {
+    "name": "Amybeth Menendez",
+    "slug": "amybeth-menendez",
+    "profileUrl": "https://blog.developer.adobe.com/en/authors/amybeth-menendez",
+    "title": "Adobe Developer Champion / Adobe Community Expert / Adobe Certified Instructor/ Building automation tools for InDesign, Photoshop, Illustrator, and Adobe Express",
+    "linkedin": "https://www.linkedin.com/in/amybeth-menendez-all-things-ink-on-paper/",
+    "links": [],
+    "isAdobeEmployee": false,
+    "isDeveloperChampion": true,
+    "hasDoc": true,
+    "docUrl": "/en/authors/amybeth-menendez",
+    "docImage": "./media_1e04996c70144dfcfc6044b56fe82a5392430f934.png?width=750&#x26;format=png&#x26;optimize=medium",
+    "image": "/images/authors/amybeth-menendez.png",
+    "fallbackImage": "/images/default-images/default-image-1.png",
+    "latestArticle": {
+      "title": "Get Unstuck on Your First Adobe Express Add-On: How a Developer Champion Helped Me Succeed",
+      "date": "2026-12-16"
+    },
+    "isComplete": true
+  },
+  {
     "name": "Arun Nagpal",
     "slug": "arun-nagpal",
     "profileUrl": "https://blog.developer.adobe.com/en/authors/arun-nagpal",
@@ -324,8 +344,8 @@
     "image": "/images/authors/colene-chow.png",
     "fallbackImage": "/images/default-images/default-image-1.png",
     "latestArticle": {
-      "title": "How the Premier League Puts Content Creation in the Hands of Millions of Fantasy Football Managers with the Adobe Express Embed SDK",
-      "date": "2026-11-18"
+      "title": "How Adobe Acrobat Brings Creative Tools into the PDF Workflow with the Adobe Express Embed SDK",
+      "date": "2026-12-21"
     },
     "isComplete": true
   },
@@ -439,8 +459,8 @@
     "image": "/images/authors/erin-finnegan.png",
     "fallbackImage": "/images/default-images/default-image-1.png",
     "latestArticle": {
-      "title": "New Community Resource Hub for Adobe Express and Creative Cloud Developers",
-      "date": "2026-06-24"
+      "title": "Celebrating the 2026 Adobe Developer Champions: Tools to Build With Today",
+      "date": "2026-12-17"
     },
     "isComplete": true
   },
@@ -581,6 +601,31 @@
     "latestArticle": {
       "title": "Six Community Tools for Faster UXP Plugin and Express Add-on Development",
       "date": "2026-11-30"
+    },
+    "isComplete": true
+  },
+  {
+    "name": "Jaroslav Bereza",
+    "slug": "jaroslav-bereza",
+    "profileUrl": "https://blog.developer.adobe.com/en/authors/jaroslav-bereza",
+    "title": "Software Engineer | Adobe Extensibility, APIs &#x26; Developer Tools",
+    "linkedin": "https://www.linkedin.com/in/j-bereza",
+    "links": [
+      {
+        "url": "https://github.com/jardicc",
+        "label": "Github"
+      }
+    ],
+    "isAdobeEmployee": false,
+    "isDeveloperChampion": true,
+    "hasDoc": true,
+    "docUrl": "/en/authors/jaroslav-bereza",
+    "docImage": "./media_11272625e5de50c80320598a02e839852f9ca94d6.png?width=750&#x26;format=png&#x26;optimize=medium",
+    "image": "/images/authors/jaroslav-bereza.png",
+    "fallbackImage": "/images/default-images/default-image-1.png",
+    "latestArticle": {
+      "title": "UXP Debugger for VS Code: Debug Plugins and Scripts Without Leaving Your Favorite Editor",
+      "date": "2026-12-14"
     },
     "isComplete": true
   },
@@ -1298,6 +1343,31 @@
       "date": "2023-05-08"
     },
     "isComplete": false
+  },
+  {
+    "name": "Vlad Vladila",
+    "slug": "vlad-vladila",
+    "profileUrl": "https://blog.developer.adobe.com/en/authors/vlad-vladila",
+    "title": "Automating InDesign for 20 years.",
+    "linkedin": "https://www.linkedin.com/in/vlad-vladila-97174356/",
+    "links": [
+      {
+        "url": "https://krommatine.eu/",
+        "label": "Krommatine Company"
+      }
+    ],
+    "isAdobeEmployee": false,
+    "isDeveloperChampion": true,
+    "hasDoc": true,
+    "docUrl": "/en/authors/vlad-vladila",
+    "docImage": "./media_1ce25eab9667b4cd30ee28423a4571bc5020f523f.png?width=750&#x26;format=png&#x26;optimize=medium",
+    "image": "/images/authors/vlad-vladila.png",
+    "fallbackImage": "/images/default-images/default-image-1.png",
+    "latestArticle": {
+      "title": "Code with Confidence: TypeScript Definitions for Adobe InDesign UXP Scripting",
+      "date": "2026-12-07"
+    },
+    "isComplete": true
   },
   {
     "name": "Walter Kimaro",
